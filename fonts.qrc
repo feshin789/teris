@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>Fonts/font1.ttf</file>
+        <file>Fonts/font2.ttf</file>
+        <file>Fonts/font3.ttf</file>
+        <file>Fonts/font4.ttf</file>
+        <file>Fonts/font5.ttf</file>
+        <file>Fonts/font6.ttf</file>
+    </qresource>
+</RCC>
